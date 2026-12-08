@@ -1,0 +1,148 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #080d19;
+  color: #fff;
+  min-height: 100vh;
+}
+
+.container {
+  min-height: 100vh;
+  padding: 35px 8%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+}
+
+.navbar, footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: white;
+  text-decoration: none;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.logo span { color: #8b9cff; }
+
+.status {
+  color: #a9b5cc;
+  font-size: 13px;
+}
+
+.hero {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  padding: 100px 0;
+}
+
+.orb {
+  position: absolute;
+  width: 380px;
+  height: 380px;
+  background: #4559ff;
+  filter: blur(150px);
+  opacity: .2;
+  border-radius: 50%;
+  z-index: -1;
+}
+
+.eyebrow {
+  color: #9baaff;
+  font-size: 12px;
+  letter-spacing: 4px;
+  margin-bottom: 25px;
+}
+
+h1 {
+  font-size: clamp(42px, 7vw, 78px);
+  line-height: 1.1;
+  letter-spacing: -3px;
+}
+
+h1 span {
+  background: linear-gradient(90deg, #8294ff, #c4a5ff);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.description {
+  color: #9da8ba;
+  line-height: 1.8;
+  max-width: 480px;
+  margin: 25px 0 35px;
+}
+
+form {
+  display: flex;
+  width: 100%;
+  max-width: 470px;
+  background: #151d2d;
+  border: 1px solid #303c54;
+  padding: 6px;
+  border-radius: 12px;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  background: transparent;
+  border: 0;
+  outline: none;
+  color: white;
+  padding: 13px;
+}
+
+button {
+  border: 0;
+  border-radius: 8px;
+  background: #8294ff;
+  color: #080d19;
+  font-weight: bold;
+  padding: 13px 20px;
+  cursor: pointer;
+}
+
+button:hover { background: #a5b2ff; }
+
+#message {
+  margin-top: 15px;
+  color: #a9b5cc;
+}
+
+footer {
+  color: #718097;
+  font-size: 12px;
+  padding-top: 25px;
+  border-top: 1px solid #202a3b;
+}
+
+@media(max-width: 600px) {
+  .container { padding: 25px 6%; }
+  .hero { padding: 90px 0; }
+  h1 { letter-spacing: -2px; }
+  .eyebrow { letter-spacing: 2px; }
+  form { flex-direction: column; gap: 5px; }
+  button { width: 100%; }
+  footer {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+}
